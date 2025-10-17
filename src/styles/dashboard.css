@@ -36,6 +36,20 @@
 .dashboard-title {
   text-align: center;
   margin-top: 1.5em;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #2d3561 0%, #5b4a7d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+}
+
+[data-theme="dark"] .dashboard-title {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .container {
@@ -53,15 +67,40 @@
 
 
 .create-button-main {
-  padding: 8px 12px;
-  border-radius: 5px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
   cursor: pointer;
-  background-color: rgb(58, 103, 199);
+  background: linear-gradient(135deg, #5b4a7d 0%, #6b5b95 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   color: white;
   font-size: 17px;
+  font-weight: 600;
   position: fixed;
   margin-bottom: 2em;
   margin-right: 1em;
   bottom: 0;
   right: 0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.create-button-main:hover {
+  background: linear-gradient(135deg, #6b5b95 0%, #7b6ba5 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.create-button-main:active {
+  transform: translateY(0);
+}
+
+[data-theme="dark"] .create-button-main {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+[data-theme="dark"] .create-button-main:hover {
+  background: rgba(255, 255, 255, 0.3);
 }

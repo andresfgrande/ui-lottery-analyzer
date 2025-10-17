@@ -17,35 +17,67 @@
     align-items: center;
     padding: 1.3rem 1.5rem;
     margin-bottom: 1rem;
-    border-radius: 10px;
-    box-shadow: -3px 8px 12px rgba(0, 0, 0, 0.18);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 20px;
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     cursor: pointer;
-    background: var(--card-bg)
   }
-  
+
   .item-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.9);
   }
-  
+
+  [data-theme="dark"] .item-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
   .item-id {
     font-size: 1.4rem;
-    color: var(--secondary-color);
+    color: #ffffff;
     font-weight: bold;
+    background: linear-gradient(135deg, #5b4a7d 0%, #6b5b95 100%);
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   }
-    
+
+  [data-theme="dark"] .item-id {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
   .item-name {
     margin: 0;
-    color: var(--color);
+    color: #2d3561;
     font-size: 1.2rem;
     font-weight: 600;
   }
-  
+
+  [data-theme="dark"] .item-name {
+    color: rgba(255, 255, 255, 0.95);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
   .item-subname {
     margin: 0;
-    color: #7f8c8d;
+    color: #5b4a7d;
     font-size: 0.9rem;
+  }
+
+  [data-theme="dark"] .item-subname {
+    color: rgba(255, 255, 255, 0.7);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
   }
   
   @media (max-width: 480px) {

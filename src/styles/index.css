@@ -1,12 +1,14 @@
 :root {
   --font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  --background-light: #ffffff;
-  --color-light: #333;
-  --card-bg-light: #ebeaea;
+  --background-light: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  --color-light: #1a1a2e;
+  --card-bg-light: rgba(255, 255, 255, 0.65);
+  --card-border-light: rgba(255, 255, 255, 0.8);
 
-  --background-dark: #121212;
-  --color-dark: #fff;
-  --card-bg-dark: #1e1e1e;
+  --background-dark: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  --color-dark: #ffffff;
+  --card-bg-dark: rgba(255, 255, 255, 0.05);
+  --card-border-dark: rgba(255, 255, 255, 0.1);
 
   --dialog-border-color-light: #c7c7c7;
   --dialog-border-color-dark: #494949;
@@ -22,6 +24,7 @@
   --background: var(--background-light);
   --color: var(--color-light);
   --card-bg: var(--card-bg-light);
+  --card-border: var(--card-border-light);
   --dialog-border-color: var(--dialog-border-color-light);
   --graphic-bg: var(--graphic-background-light);
 }
@@ -30,13 +33,16 @@
   --background: var(--background-dark);
   --color: var(--color-dark);
   --card-bg: var(--card-bg-dark);
+  --card-border: var(--card-border-dark);
   --dialog-border-color: var(--dialog-border-color-dark);
   --graphic-bg: var(--graphic-background-dark);
 }
 
 body {
   background: var(--background);
+  background-attachment: fixed;
   color: var(--color);
   font-family: var(--font-family);
   margin: 0;
+  min-height: 100vh;
 }
